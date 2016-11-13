@@ -9,7 +9,7 @@
     * Wie sieht die Schnittstelle aus? Definieren! (Marvin und Niklas) 
 * Code nicht kopieren, sondern ins Repository rein
   * Zweiter Workspace – Checkout von Repository – Verbindung zu Repository trenne
-  * Oder einen Brench (ein Projekt zu Brench A und zweites Projekt zu Brench* )
+  * Oder einen Branch (ein Projekt zu Branch A und zweites Projekt zu Branch)
   * Oder im selben Projekt zweiter Checkout erstellen
 * Datenbank: PlugIn für Android Studio
   * Was wurde in Datenbank gespeichert?
