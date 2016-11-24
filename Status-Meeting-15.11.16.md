@@ -1,4 +1,4 @@
-Status Meeting am 15.11.2016
+## Status Meeting am 15.11.2016
 
 * Nächstes Status Meeting entfällt, da sich die Gruppe zum Arbeiten so treffen möchte
 * 09.12.2016 oder 20.01.2017/27.01.2017 Liebherr Besuch anfragen - Gruppenmitglieder müssen bis Mittwoch, 16.11.16 Bescheid geben, ob sie am 20.01. und/oder 27.01.17 Zeit haben.
